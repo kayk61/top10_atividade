@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #10131a;
+    color: #222;
+}
+
+header {
+    background: #182848;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+nav {
+    background: #0b0d12;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #66ccff;
+}
+
+main {
+    width: min(1100px, 92%);
+    margin: 30px auto;
+}
+
+.intro,
+.card,
+.detalhe {
+    background: rgb(252, 251, 251);
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.ranking {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    transition: .2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.btn {
+    display: inline-block;
+    background: #182848;
+    color: white;
+    padding: 9px 14px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #2f4f88;
+}
+
+.posicao {
+    color: #666;
+}
+
+footer {
+    text-align: center;
+    color: #7d2424;
+    padding: 25px;
+}
+
+.carousel-item img {
+    width: 80%;
+    max-width: 500px;
+    height: auto;
+}

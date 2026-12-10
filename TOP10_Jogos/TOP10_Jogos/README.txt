@@ -1,0 +1,1 @@
+Gabarito técnico para correção. Verifique estrutura, navegação, HTML5 semântico, CSS externo, páginas individuais e organização.
